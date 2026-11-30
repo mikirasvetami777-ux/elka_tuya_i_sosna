@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Питомник «Ёлка, туя и сосна»</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Lora&display=swap" rel="stylesheet">
+<style>
+body { margin: 0; font-family: 'Lora', Georgia, serif; background: #f1f7ee; color: #1f3d2b; text-align: center; line-height: 1.6; }
+header { background: linear-gradient(135deg, #2e6b3f, #4f8f5f); color: #fff; padding: 80px 20px; }
+h1 { margin: 0 0 10px; font-family: 'Playfair Display', Georgia, serif; font-size: 44px; }
+header p { margin: 0; font-size: 20px; }
+main { max-width: 800px; margin: 40px auto; padding: 0 20px; }
+section { background: #fff; border-radius: 16px; padding: 30px; margin-bottom: 30px; box-shadow: 0 4px 14px rgba(31, 61, 43, 0.12); }
+h2 { margin-top: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 30px; }
+p { font-size: 19px; }
+.button { display: inline-block; background: #2e6b3f; color: #fff; text-decoration: none; padding: 14px 32px; border-radius: 30px; font-size: 18px; }
+.button:hover { background: #1f4d2c; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; } .card { background: #f1f7ee; border-radius: 12px; padding: 12px; } .photo { height: 120px; border-radius: 8px; background: #cfe3c8; display: flex; align-items: center; justify-content: center; font-size: 14px; } .card h3 { margin: 12px 0 4px; font-size: 18px; } .card p { margin: 0; font-size: 15px; }
+.photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 8px; }
+body { background: url(img/fon.png) center/cover fixed no-repeat; }
+section { background: rgba(255,255,255,0.8); border-radius: 12px; }
+header { background: none; padding: 0; border-radius: 0; }
+header img { display: block; width: 100%; height: auto; }
+header img { opacity: 0.85; }
+header img { -webkit-mask-image: linear-gradient(to right, transparent 0%, black 30%, black 70%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 30%, black 70%, transparent 100%); }
+header img { -webkit-mask-image: linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%); mask-image: linear-gradient(to right, transparent 0%, black 20%, black 80%, transparent 100%); }
+section { width: 78%; margin-left: 2%; margin-right: auto; box-sizing: border-box; }
+.btn { display: inline-block; margin: 6px 0 12px; padding: 10px 26px; background: #3f7d4e; color: #fff; text-decoration: none; border-radius: 24px; font-size: 16px; }
+.btn:hover { background: #2e6a3d; }
+.insta img { width: 140px; height: 140px; border-radius: 50%; object-fit: cover; display: block; transition: transform 0.2s; }
+.insta img:hover { transform: scale(1.08); }
+.insta { display: inline-block; width: 140px; height: 140px; border-radius: 50%; }
+main section:last-of-type { background: rgba(255,255,255,0.6); }
+</style>
+</head>
+<body>
+<header><img src="img/shapka.png" alt="Питомник Ёлка, туя и сосна"></header>
+<main>
+<section>
+<h2>Наши растения</h2>
+<div class="cards"><div class="card"><div class="photo"><img src="img/tuya.jpg" alt="Туя"></div><h3>Туя</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/el.jpg" alt="Ель"></div><h3>Ель</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/sosna.png" alt="Сосна"></div><h3>Сосна</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/elvudi.jpg" alt="Элвуди"></div><h3>Кипарисовик Лоусона «Элвуди»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/blue-carpet.jpg" alt="Можжевельник"></div><h3>Можжевельник «Блю Карпет»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/baresklety.jpg" alt="Бересклет"></div><h3>Бересклет</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card" style="grid-column:1/-1;"><div class="photo" style="height:140px;display:flex;align-items:center;justify-content:center;font-size:64px;background:#dcebd8;border-radius:8px;">🌿</div><h3>И многое другое</h3><p>В нашем саду растёт ещё много разных растений. Спрашивайте!</p></div></div>
+</section>
+<section>
+<h2>Контакты</h2>
+<p>Елена: <a href="tel:+375297117769">+375 29 711 7769</a></p>
+<p>Александр: <a href="tel:+375295646586">+375 29 564 6586</a></p>
+<p>Заславль, ул. Великая, 35/1</p>
+<a class="button" href="https://www.google.com/maps/search/?api=1&query=Заславль,+ул.+Великая,+35/1" target="_blank">Как нас найти</a>
+<p>Мы в Instagram: elka_tuya_i_sosna</p>
+<p>Мы в Threads: <a href="https://www.threads.net/@elka_tuya_i_sosna" target="_blank">elka_tuya_i_sosna</a></p>
+<a class="insta" href="https://www.instagram.com/elka_tuya_i_sosna/" target="_blank"><img src="img/logo.png" alt="Наш Instagram"></a>
+</section>
+</main>
+</body>
+</html>
