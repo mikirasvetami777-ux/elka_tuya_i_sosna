@@ -37,6 +37,10 @@ main section:last-of-type { background: rgba(255,255,255,0.6); }
 .map { display: flex; align-items: center; justify-content: center; font-size: 64px; background: #cfe6f5; border: 6px solid #1f3d2b; box-sizing: border-box; text-decoration: none; }
 .map { border: none; background: none; display: inline-block; }
 .map img { border: 6px solid #1f3d2b; box-sizing: border-box; }
+a[href^="tel:"]:not(.btn){color:#1b7f79 !important;}
+.about{font-size:20px;text-align:center;margin:10px 0 20px;}
+.reviews{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin:20px 0;}
+.otzyv{flex:1 1 220px;background:#f3f7f1;border-radius:14px;padding:14px 18px;text-align:center;}
 </style>
 </head>
 <body>
@@ -44,7 +48,18 @@ main section:last-of-type { background: rgba(255,255,255,0.6); }
 <main>
 <section>
 <h2>Наши растения</h2>
-<div class="cards"><div class="card"><div class="photo"><img src="img/tuya.jpg" alt="Туя"></div><h3>Туя</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/el.jpg" alt="Ель"></div><h3>Ель</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/sosna.png" alt="Сосна"></div><h3>Сосна</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/elvudi.jpg" alt="Элвуди"></div><h3>Кипарисовик Лоусона «Элвуди»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/blue-carpet.jpg" alt="Можжевельник"></div><h3>Можжевельник «Блю Карпет»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/baresklety.jpg" alt="Бересклет"></div><h3>Бересклет</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card" style="grid-column:1/-1;"><div class="photo" style="height:140px;display:flex;align-items:center;justify-content:center;font-size:64px;background:#dcebd8;border-radius:8px;">🌿</div><h3>И многое другое</h3><p>В нашем саду растёт ещё много разных растений. Спрашивайте!</p></div></div>
+<p class="about">«Ёлка, туя и сосна» — будущий питомник без пафоса.</p>
+<div class="cards"><div class="card"><div class="photo"><img src="img/tuya.jpg" alt="Туя"></div><h3>Туя</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/el.jpg" alt="Ель"></div><h3>Ель</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/sosna.png" alt="Сосна"></div><h3>Сосна</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/baresklety.jpg" alt="Бересклет"></div><h3>Бересклет</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/blue-carpet.jpg" alt="Можжевельник"></div><h3>Можжевельник «Блю Карпет»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card"><div class="photo"><img src="img/elvudi.jpg" alt="Элвуди"></div><h3>Кипарисовик Лоусона «Элвуди»</h3><p>Цена по запросу</p><a class="btn" href="tel:+375297117769">Заказать</a></div><div class="card" style="grid-column:1/-1;"><div class="photo" style="height:180px;"><img src="img/sad.png" alt="Наш сад" style="width:100%;height:100%;object-fit:cover;"></div><h3>И многое другое</h3><p>В нашем саду растёт ещё много разных растений. Спрашивайте!</p></div></div>
+</section>
+<section>
+<h2>Отзывы</h2>
+<div class="reviews">
+<div class="otzyv"><div style="background:#253d2d;border-radius:10px;overflow:hidden;"><img src="img/otzyv1.png" alt="Отзыв из Instagram" style="width:100%;display:block;mix-blend-mode:lighten;"></div></div>
+<div class="otzyv"><div style="background:#253d2d;border-radius:10px;overflow:hidden;"><img src="img/otzyv2.png" alt="Отзыв из Instagram" style="width:100%;display:block;mix-blend-mode:lighten;"></div></div>
+<div class="otzyv"><div style="background:#253d2d;border-radius:10px;overflow:hidden;"><img src="img/otzyv3.png" alt="Отзыв из Instagram" style="width:100%;display:block;mix-blend-mode:lighten;"></div></div>
+<div class="otzyv"><div style="background:#253d2d;border-radius:10px;overflow:hidden;"><img src="img/otzyv4.png" alt="Отзыв из Instagram" style="width:100%;display:block;mix-blend-mode:lighten;"></div></div>
+</div>
+<p style="text-align:center;margin:10px 0 20px;"><a class="btn" href="https://www.instagram.com/elka_tuya_i_sosna/" target="_blank" rel="noopener">Оставить отзыв в Instagram</a></p>
 </section>
 <section>
 <h2>Контакты</h2>
